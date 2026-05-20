@@ -1,0 +1,1 @@
+const indexRoutes = require('./routes/index');
